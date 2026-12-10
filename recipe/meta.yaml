@@ -1,5 +1,5 @@
 {% set name = "c-blosc2" %}
-{% set version = "3.9.1" %}
+{% set version = "3.9.2" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Blosc/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: 2c3c668d8d44d1e057bdc87491102babe9009996c71036870a6be9479c415430
+  sha256: eb512806b40dd7fa823e27625fae2a47549a88cf709c5b0355d1a976c9bc81ce
 
 build:
   number: 0
